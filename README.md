@@ -26,4 +26,5 @@ Loads fire data from files in '\fires' for a fire season for a single year. Anal
 ## fires.py
 Streams 'MODIS Thermal Anomalies/Fire Daily' from planetary-computer. Fires are identified in the fire-mask. Some filtering is performed to only inspect major fires. Daily fire observations are collated and then combined such that a single fire can be identified across multiple days. The individual fires and their durations are saved to '\fires'.
 ## wind.ipynb
+Loads 'ERA5 monthly averaged data on pressure levels from 1940 to present'. Treating the wind components as a velocity field, the average wind path to Bozeman, MT is determined by integrating backwards for each month during the fire season. The lat/lon coordinates defining this path are saved to csv files in '\wind'.
 
