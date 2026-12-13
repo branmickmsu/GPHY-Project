@@ -1,6 +1,6 @@
 # GPHY-Project
 
-The fundamental goal of this project is to develop an algorithm to determine the age of smoke observed by an AERONET observation station using fire satellite observations and wind weather reanalysis. Commentary on the state of the project, methods, further description of the datasets, and citations are located in the (name pdf file).
+The fundamental goal of this project is to develop an algorithm to determine the age of smoke observed by an AERONET observation station using fire satellite observations and wind weather reanalysis. Commentary on the state of the project, methods, further description of the datasets, and citations are located in Mickelson_Project_Report.pdf.
 
 ### To run this code:
 Most data is already available. However, the 'ERA5 monthly averaged data on pressure levels from 1940 to present' files are too large to upload to github (even when zipped). To run files that depend on ERA5 data, the era5.ipynb must be run first to download the data. This will take a considerable amount of time but less than an hour. It should be expected that all code has absolute paths that should be updated for the user's machine. 
